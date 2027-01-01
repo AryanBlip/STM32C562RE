@@ -1,3 +1,13 @@
+/*
+Component	Connect to Nucleo	Purpose
+3.3V	3V3 pin	Voltage supply
+Known resistor (120 Ω) – one end	3V3	Voltage divider supply
+Known resistor (120 Ω) – other end	A0	Analogue measurement point
+Unknown resistor – one end	A0	Resistance being measured
+Unknown resistor – other end	GND	Ground reference
+*/
+
+
 const float KNOWN = 120.0;   // change to your resistor's value in ohms
 
 void setup() {
